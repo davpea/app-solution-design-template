@@ -1,4 +1,4 @@
-# app-solution-design-template
+# Solution Design Template For Apps Targeting Apple Devices
 
 **About:**
 A solution design template that can be used with AI coding assistants to ensure a consistent approach to build of apps that target apple devices.  
